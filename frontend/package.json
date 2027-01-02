@@ -35,14 +35,15 @@
     "socket.io-client": "^4.8.3"
   },
   "scripts": {
-    "update-ip": "node scripts/update-ip.js",
-    "prestart": "node scripts/update-ip.js",
-    "start": "expo start -c",
-    "tunnel": "npm run update-ip && expo start --tunnel",
-    "android": "npm run update-ip && expo start --android",
-    "ios": "npm run update-ip && expo start --ios",
-    "web": "npm run update-ip && expo start --web"
-  },
+  "update-ip": "node scripts/update-ip.js",
+  "prestart": "node scripts/update-ip.js",
+  "start": "expo start -c",
+  "tunnel": "npm run update-ip && expo start --tunnel",
+  "android": "npm run update-ip && expo start --android",
+  "ios": "npm run update-ip && expo start --ios",
+  "web": "npm run update-ip && expo start --web",
+  "build:web": "expo export --platform web"
+},
   "private": true,
   "expo": {
     "doctor": {
